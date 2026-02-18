@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Google Translator</h1>
+        </header>
+
+        <!-- Main Translation Panel -->
+        <div class="translator-panel">
+            <!-- Source Language Section -->
+            <div class="language-section source-section">
+                <div class="language-header">
+                    <h2>Word</h2>
+                </div>
+                <textarea class="input-element" placeholder="Enter text to translate..."></textarea>
+                <div class="text-info">
+                    <span class="char-count">0 / 5000</span>
+                </div>
+            </div>
+
+            <!-- Swap Button -->
+            <button class="swap-button" title="Swap languages">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.99 11L3 15h3v6h3v-6h3l-3.01-4zm6.01 0v-4h-3v6h-3l3.01 4 2.99-4h3v-2h-3z"/>
+                </svg>
+            </button>
+
+            <!-- Target Language Section -->
+            <div class="language-section target-section">
+                <div class="language-header">
+                    <h2>Definition</h2>
+                </div>
+                <div class="result-area">
+                    <p class="result"></p>
+                    <div class="translations-info">
+                        <div class="info-group">
+                            <h3>Definition:</h3>
+                            <p class="definition"></p>
+                        </div>
+                        <div class="info-group">
+                            <h3>Synonyms:</h3>
+                            <p class="synonyms"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="result-actions">
+                    <button class="copy-button" title="Copy translation">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                        </svg>
+                        Copy
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
